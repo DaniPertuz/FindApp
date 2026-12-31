@@ -1,5 +1,4 @@
-export { default as AddEditButton } from '@/shared/components/ui/AddEditButton';
-export { default as BackButton } from '@/shared/components/ui/BackButton';
+export { default as Body } from '@/shared/components/ui/typography/Body';
 export { default as BodySmall } from '@/shared/components/ui/typography/BodySmall';
 export { default as ButtonComponent } from '@/shared/components/ui/typography/ButtonComponent';
 export { default as Callout } from '@/shared/components/ui/typography/Callout';
@@ -12,6 +11,4 @@ export { default as H2 } from '@/shared/components/ui/typography/H2';
 export { default as H3 } from '@/shared/components/ui/typography/H3';
 export { default as H4 } from '@/shared/components/ui/typography/H4';
 export { default as Headline } from '@/shared/components/ui/typography/Headline';
-export { default as KeyboardAvoidingViewComponent } from '@/shared/components/layout/KeyboardAvoidingViewComponent';
-export { default as StatusBarComponent } from '@/shared/components/layout/StatusBarComponent';
 export { default as Subheadline } from '@/shared/components/ui/typography/Subheadline';
