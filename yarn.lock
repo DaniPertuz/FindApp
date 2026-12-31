@@ -2788,6 +2788,7 @@ __metadata:
     prettier: 2.8.8
     react: 19.3.0
     react-native: 0.89.1
+    react-native-dotenv: ^5.0.0
     react-native-fast-image: ^10.11.0
     react-native-safe-area-context: ^5.5.2
     react-test-renderer: 19.3.0
@@ -3924,6 +3925,15 @@ __metadata:
   dependencies:
     esutils: ^2.0.2
   checksum: fd7673ca77fe26cd5cba38d816bc72d641f500f1f9b25b83e8ce28827fe2da7ad583a8da26ab6af85f834138cf8dae9f69b0cd6ab925f52ddab1754db44d99ce
+  languageName: node
+  linkType: hard
+
+"dotenv@npm:^18.0.1":
+  version: 18.0.10
+  resolution: "dotenv@npm:18.0.10"
+  bin:
+    dotenv: dist/cli.cjs
+  checksum: 24227eecb13e5109cf511ce7ca8aa523b1c9740cbad4de95c7d4a02bdd0840dfd9d0158e4cc8dc80e237718fa23163f536bfb542247f121dd5f7b3a88f09979b
   languageName: node
   linkType: hard
 
@@ -7397,6 +7407,15 @@ __metadata:
   version: 19.3.1
   resolution: "react-is@npm:19.3.1"
   checksum: e66f96e15807a8d5948502a026780b53ac95f993c5772f999e4e71ab591d5632fcc7f966abf6a8208ec6a2b880473ad61eb4767c332571422b2852e93f4750dc
+  languageName: node
+  linkType: hard
+
+"react-native-dotenv@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "react-native-dotenv@npm:5.0.0"
+  dependencies:
+    dotenv: ^18.0.1
+  checksum: eaf6e723994ad7f37d39f2aa9ce71949ca0e3b822a3c69cce5805792f77a3e0b7d1e89449b45fd914b4e92f4b313a0752dd00bb9afa0fe169e9c2a79e057fe49
   languageName: node
   linkType: hard
 
