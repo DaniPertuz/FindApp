@@ -2880,6 +2880,7 @@ __metadata:
     jest: ^29.6.3
     prettier: 2.8.8
     react: 19.3.0
+    react-hook-form: ^7.94.0
     react-native: 0.89.1
     react-native-dotenv: ^5.0.0
     react-native-fast-image: ^10.11.0
@@ -2891,6 +2892,7 @@ __metadata:
     react-native-worklets: ^0.15.0
     react-test-renderer: 19.3.0
     typescript: ^6.0.3
+    zustand: ^5.1.1
   languageName: unknown
   linkType: soft
 
@@ -7505,6 +7507,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-hook-form@npm:^7.94.0":
+  version: 7.94.0
+  resolution: "react-hook-form@npm:7.94.0"
+  peerDependencies:
+    "@types/react": "*"
+    react: ^16.8.0 || ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 81dc8f8d69351d9cd65da6619495cd67070a74c79908b31b7830ba8b1361d529f939e245678f38d3a3e65e1027f4a86eeffef0b145d35479270654e9bf073b00
+  languageName: node
+  linkType: hard
+
 "react-is@npm:^16.13.1":
   version: 16.13.1
   resolution: "react-is@npm:16.13.1"
@@ -9176,5 +9191,26 @@ __metadata:
   version: 4.6.7
   resolution: "zod@npm:4.6.7"
   checksum: 6801f5067dd43204d5ed2b4f2f0d09f891365ecfdd385877901e42f6f6ebf67e8943b385c71eaba53081029dd21f4740f16c91497a06f95195e209bffef92056
+  languageName: node
+  linkType: hard
+
+"zustand@npm:^5.1.1":
+  version: 5.1.1
+  resolution: "zustand@npm:5.1.1"
+  peerDependencies:
+    "@types/react": ">=18.0.0"
+    immer: ">=9.0.6"
+    react: ">=18.0.0"
+    use-sync-external-store: ">=1.2.0"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    immer:
+      optional: true
+    react:
+      optional: true
+    use-sync-external-store:
+      optional: true
+  checksum: 84ae564a4f5189c4806fab40e9d0fa555753cf5f13722054ef1ecc86b4d76227b9042df067c81e26962e47bedeb3d8e4da10f280cd274ce31fc21d8efaaab406
   languageName: node
   linkType: hard
